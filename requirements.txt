@@ -1,0 +1,6 @@
+# Aplikasi ini berjalan penuh hanya dengan Python standar
+# (tkinter & sqlite3 sudah bawaan Python, tidak perlu install).
+#
+# Library tambahan di bawah HANYA untuk fitur grafik (opsional).
+# Install dengan:  pip install -r requirements.txt
+matplotlib>=3.7
